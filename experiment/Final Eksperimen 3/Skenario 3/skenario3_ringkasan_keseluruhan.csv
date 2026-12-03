@@ -1,0 +1,3 @@
+model,n_run,mean_fitness,std_fitness,best_fitness,mean_penalty,min_penalty,mean_exec_time,feasible_rate_%
+Model 1 (Full COA),24,185200.0,16623.296382146822,160830,185200.0,160830,1216.3216666666667,0.0
+Model 2 (Greedy),24,223298.75,124.28272467311184,223090,223298.75,223090,1041.7762500000001,0.0

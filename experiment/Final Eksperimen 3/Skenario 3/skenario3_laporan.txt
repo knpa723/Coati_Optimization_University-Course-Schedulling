@@ -1,0 +1,23 @@
+=== SKENARIO 3: PERBANDINGAN MODEL 1 (FULL COA) vs MODEL 2 (GREEDY) ===
+
+Model 1 (Full COA):
+  Mean fitness   : 185200.00000000 (std 16623.29638215)
+  Best fitness   : 160830.00000000
+  Mean penalty   : 185200.0  (min 160830)
+  Mean exec time : 1216.32 s
+  Feasible rate  : 0.0%
+
+Model 2 (Greedy):
+  Mean fitness   : 223298.75000000 (std 124.28272467)
+  Best fitness   : 223090.00000000
+  Mean penalty   : 223298.8  (min 223090)
+  Mean exec time : 1041.78 s
+  Feasible rate  : 0.0%
+
+KESIMPULAN: rata-rata fitness (penalty) lebih rendah pada Model 1 (Full COA).
+
+CATATAN PENTING:
+- Model 1 memiliki constraint tambahan H7 (dosen tidak berminat) yang tidak ada di Model 2,
+  sehingga penalti Model 1 dapat lebih tinggi karena sumber pelanggaran ekstra.
+- Perbedaan kedua model mencakup DUA faktor: strategi inisialisasi (greedy vs acak)
+  DAN penanganan dosen (fix vs variabel COA). Interpretasi harus menyebut keduanya.

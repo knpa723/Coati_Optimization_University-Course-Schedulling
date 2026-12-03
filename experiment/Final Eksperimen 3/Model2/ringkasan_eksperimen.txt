@@ -1,0 +1,20 @@
+=== RINGKASAN EKSPERIMEN COA MODEL 2 (Greedy Initialization) ===
+
+Total run: 24 (8 kombinasi x 3 seed)
+
+--- SKENARIO 1: PARAMETER ---
+Dampak population terhadap fitness: 0.00%
+Dampak max_iter terhadap fitness: 0.14%
+Dampak slot_interval terhadap fitness: 0.00%
+Konfigurasi terbaik: pop=30, iter=1000, interval=50
+
+--- SKENARIO 2: CONSTRAINTS ---
+Rata-rata penurunan penalty: 0.47%
+Run mencapai feasible: 0.0%
+  H1_room_conflict         | elim 100.0% | residual 0.00
+  H2_lecturer_conflict     | elim 100.0% | residual 0.00
+  H3_lecturer_overload     | elim   0.0% | residual 220.00
+  H4_room_type_mismatch    | elim 100.0% | residual 0.00
+  H5_lunch_break           | elim 100.0% | residual 0.00
+  H6_class_completeness    | elim 100.0% | residual 0.00
+  S1_floor_movement        | elim   0.0% | residual 329.88
