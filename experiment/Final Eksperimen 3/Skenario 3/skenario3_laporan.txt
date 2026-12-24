@@ -17,7 +17,7 @@ Model 2 (Greedy):
 KESIMPULAN: rata-rata fitness (penalty) lebih rendah pada Model 2 (Greedy).
 
 CATATAN PENTING:
-- Model 1 memiliki constraint tambahan H7 (dosen tidak berminat) yang tidak ada di Model 2,
-  sehingga penalti Model 1 dapat lebih tinggi karena sumber pelanggaran ekstra.
-- Perbedaan kedua model mencakup DUA faktor: strategi inisialisasi (greedy vs acak)
-  DAN penanganan dosen (fix vs variabel COA). Interpretasi harus menyebut keduanya.
+- Kedua model menggunakan constraint H1 sampai H7 dan S1 yang sama.
+- Kedua model menggunakan variabel keputusan dosen, ruang, dan waktu yang dapat diubah selama optimasi.
+- Perbedaan utama kedua model terletak pada strategi inisialisasi populasi:
+  Model 1 menggunakan inisialisasi acak, sedangkan Model 2 menggunakan Greedy Initialization.
